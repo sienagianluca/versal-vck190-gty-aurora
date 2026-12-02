@@ -34,4 +34,4 @@ python3 sim/check_captures.py
 
 The self-checking XSim test exercises the authored RTL, including power-up and manual reset sequencing, TX backpressure, RX counter wraparound and error detection. The Python check reads the saved board captures. Running these checks requires no board.
 
-An academic project developed by **Gianluca Siena and Riccardo Danei**under the supervision of **Christian Valenti and Riccardo La Cesa**.
+An academic project developed by **Gianluca Siena and Riccardo Danei** under the supervision of **Christian Valenti and Riccardo La Cesa**.
